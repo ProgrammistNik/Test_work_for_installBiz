@@ -1,0 +1,148 @@
+/* Основные стили для темной темы */
+body {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+/* Стили для карточек */
+.card {
+    backdrop-filter: blur(10px);
+    background: rgba(33, 37, 41, 0.9) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Стили для заголовков карточек */
+.card-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-weight: 600;
+}
+
+/* Стили для полей ввода */
+.form-control {
+    background: rgba(33, 37, 41, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff !important;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background: rgba(33, 37, 41, 0.9) !important;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    color: #ffffff !important;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Стили для групп ввода */
+.input-group-text {
+    background: rgba(33, 37, 41, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+/* Стили для кнопок */
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 12px 24px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #0b5ed7);
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(45deg, #198754, #157347);
+    border: none;
+}
+
+/* Стили для уведомлений */
+.alert {
+    border: none;
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+}
+
+.alert-success {
+    background: rgba(25, 135, 84, 0.9);
+    color: #ffffff;
+}
+
+.alert-danger {
+    background: rgba(220, 53, 69, 0.9);
+    color: #ffffff;
+}
+
+.alert-info {
+    background: rgba(13, 202, 240, 0.9);
+    color: #ffffff;
+}
+
+/* Стили для ссылок */
+a {
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+/* Кастомный скроллбар */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(33, 37, 41, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Анимации для иконок */
+.bi {
+    transition: all 0.3s ease;
+}
+
+.bi:hover {
+    transform: scale(1.1);
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .card {
+        margin: 10px;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+    }
+} 
